@@ -1,0 +1,8 @@
+section 8: characteristic polynomial (z - 1)*(2*z - 1)*(2*z + 1)**2/8
+monomial checks: sharp orders 1 to 16, exact
+monomial checks: Gaussian orders 1 to 16, exact
+integer cut and mark schedules checked: 3270
+spectral effective range: 7.4498975905239209988802409921034
+k^2 = 1e-9 absolute difference: 3.3394055e-8
+k^2 = 1e-18 absolute difference: 3.3394055e-17
+k^2 = 1e-36 absolute difference: 3.3394055e-35
